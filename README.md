@@ -4,15 +4,15 @@
 
 **A phone built from scratch: custom PCB, ESP32-S3, and firmware written from the ground up.**
 
-![ESP32-S3](https://img.shields.io/badge/ESP32--S3-N16R8-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-4CAF50?style=for-the-badge)
+![ESP32-S3](https://img.shields.io/badge/ESP32--S3-N16R8-E7352C?style=flat&logo=espressif&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat&logo=platformio&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-4CAF50?style=flat)
 
-![License](https://img.shields.io/badge/license-GPLv3-blue?style=flat-square)
-![Status](https://img.shields.io/badge/status-feature--complete%2C%20unmaintained-lightgrey?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/acupalx/TheBrick?style=flat-square)
+![License](https://img.shields.io/badge/license-GPLv3-blue?style=flat)
+![Status](https://img.shields.io/badge/status-feature--complete%2C%20unmaintained-lightgrey?style=flat)
+![Last commit](https://img.shields.io/github/last-commit/acupalx/TheBrick?style=flat)
 
 <img width="300" alt="TheBrick app menu" src="https://github.com/user-attachments/assets/b62a5dcb-d8c0-45bf-b027-b719a0dc71d0" />
 
